@@ -1,0 +1,53 @@
+{
+  "name": "sugacoat",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit",
+    "lint": "eslint . --max-warnings 0",
+    "lint:styles": "stylelint \"src/**/*.{scss,vue}\"",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "check:lines": "node scripts/check-lines.mjs",
+    "check:copy": "node scripts/check-copy.mjs",
+    "verify": "pnpm lint && pnpm lint:styles && pnpm typecheck && pnpm test && pnpm check:lines && pnpm check:copy && pnpm build"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "latest",
+    "@fontsource-variable/geist-mono": "latest",
+    "@iconify-json/devicon": "^1.2.90",
+    "@vueuse/core": "latest",
+    "pinia": "latest",
+    "reka-ui": "latest",
+    "sugar-high": "latest",
+    "vue": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@iconify-json/solar": "latest",
+    "@types/node": "latest",
+    "@vitejs/plugin-vue": "latest",
+    "@vue/test-utils": "latest",
+    "eslint": "latest",
+    "eslint-config-prettier": "latest",
+    "eslint-plugin-vue": "latest",
+    "eslint-plugin-vuejs-accessibility": "latest",
+    "happy-dom": "latest",
+    "postcss-html": "^2.0.1",
+    "prettier": "latest",
+    "sass": "latest",
+    "stylelint": "latest",
+    "stylelint-config-standard-scss": "latest",
+    "typescript": "5.9.3",
+    "typescript-eslint": "latest",
+    "unplugin-icons": "latest",
+    "vite": "latest",
+    "vitest": "latest",
+    "vue-tsc": "latest"
+  }
+}

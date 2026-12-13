@@ -1,0 +1,65 @@
+:root {
+  color-scheme: light;
+  --page: #fafafa;
+  --surface: #ffffff;
+  --surface-sunken: #f4f4f5;
+  --control: #ffffff;
+  --control-hover: #f4f4f5;
+  --stage: #fafafa;
+  --ink: #141414;
+  --ink-soft: #3c3f48;
+  --ink-muted: #6e6e6e;
+  --ink-faint: #8a8d96;
+  --hair: rgb(0 0 0 / 0.08);
+  --hair-strong: #e2e2e5;
+  --ring: #e2e2e5;
+  --btn-primary-bg: #141414;
+  --btn-primary-fg: #fafafa;
+  --btn-primary-hover: #2a2c33;
+  --accent: #3452e5;
+  --accent-fill: #3452e5;
+  --accent-tint: #eef1fe;
+  --accent-ring: rgb(52 82 229 / 0.35);
+  --stage-glow: none;
+  --ok: #1a7f52;
+  --danger: #c62a2f;
+  --shadow-control: 0 1px 2px rgb(0 0 0 / 0.05);
+  --shadow-menu: 0 0 0 1px rgb(0 0 0 / 0.06), 0 2px 6px rgb(37 35 36 / 0.06), 0 12px 32px -8px rgb(37 35 36 / 0.12);
+  --shadow-card: 0 1px 2px rgb(37 35 36 / 0.04), 0 0 0 1px rgb(37 35 36 / 0.04);
+  --shadow-shot: inset 0 0 0 1px rgb(0 0 0 / 0.06), 0 2px 6px rgb(37 35 36 / 0.05), 0 12px 32px -12px rgb(37 35 36 / 0.12);
+  --control-fill: linear-gradient(#ffffff, #f6f6f7);
+  --control-border: #dcdce0;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --page: #0f0f0f;
+  --surface: #181818;
+  --surface-sunken: #141414;
+  --control: #1a1a1a;
+  --control-hover: #222222;
+  --stage: #0f0f0f;
+  --ink: #ededed;
+  --ink-soft: #c4c6ce;
+  --ink-muted: #a0a0a0;
+  --ink-faint: #62656e;
+  --hair: rgb(255 255 255 / 0.1);
+  --hair-strong: #2c2c2c;
+  --ring: #2c2c2c;
+  --btn-primary-bg: #ededed;
+  --btn-primary-fg: #111111;
+  --btn-primary-hover: #ffffff;
+  --accent: #8ea4fa;
+  --accent-fill: #4d6cf3;
+  --accent-tint: #1b2340;
+  --accent-ring: rgb(142 164 250 / 0.45);
+  --stage-glow: none;
+  --ok: #3dd68c;
+  --danger: #ff9592;
+  --shadow-control: 0 1px 2px rgb(0 0 0 / 0.35);
+  --shadow-menu: 0 0 0 1px rgb(255 255 255 / 0.07), 0 2px 6px rgb(0 0 0 / 0.3), 0 12px 32px -8px rgb(0 0 0 / 0.4);
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.4), 0 0 0 1px rgb(255 255 255 / 0.06);
+  --shadow-shot: inset 0 0 0 1px rgb(255 255 255 / 0.08), 0 2px 6px rgb(0 0 0 / 0.25), 0 12px 32px -12px rgb(0 0 0 / 0.4);
+  --control-fill: linear-gradient(#2b2c34, #24252c);
+  --control-border: #3c3d47;
+}
