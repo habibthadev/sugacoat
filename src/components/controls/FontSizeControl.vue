@@ -102,6 +102,6 @@ const current = computed(() => appearance.fontSize)
 }
 
 @media (pointer: coarse) {
-  .seg-btn { height: 40px; min-width: 44px; }
+  .seg-btn { height: 44px; min-width: 44px; }
 }
 </style>

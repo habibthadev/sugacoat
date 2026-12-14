@@ -102,6 +102,6 @@ const current = computed(() => appearance.padding)
 }
 
 @media (pointer: coarse) {
-  .seg-btn { height: 40px; min-width: 48px; }
+  .seg-btn { height: 44px; min-width: 48px; }
 }
 </style>

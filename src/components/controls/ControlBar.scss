@@ -10,8 +10,8 @@
   transform: translateX(-50%);
   display: flex;
   align-items: center;
-  gap: 3px;
-  max-width: calc(100vw - 24px);
+  gap: 2px;
+  max-width: calc(100vw - 16px);
   padding: 6px;
   border-radius: var(--radius-pill);
   background: var(--surface);
@@ -32,8 +32,14 @@
   margin: 0 2px;
 }
 
-@media (max-width: 1180px) {
+@media (max-width: 1500px) {
   .desktop-bar .trigger-value {
+    display: none;
+  }
+}
+
+@media (max-width: 1300px) {
+  .desktop-bar .trigger-chevron {
     display: none;
   }
 }

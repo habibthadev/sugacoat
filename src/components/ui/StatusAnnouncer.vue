@@ -78,9 +78,9 @@ onBeforeUnmount(() => window.clearTimeout(timer))
   transform: translateX(-50%) scale(0.96) translateY(6px);
 }
 
-@media (max-width: 899px) {
+@media (max-width: 1179px) {
   .status-toast {
-    bottom: calc(118px + env(safe-area-inset-bottom));
+    bottom: calc(168px + env(safe-area-inset-bottom));
   }
 }
 </style>

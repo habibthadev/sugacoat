@@ -54,7 +54,7 @@ const titleStyle = computed(() => {
     left: `${(props.metrics.panelX + 106) * s}px`,
     top: `${props.metrics.panelY * s}px`,
     height: `${props.metrics.chromeH * s}px`,
-    fontSize: `${Math.max(11, 13 * s)}px`,
+    fontSize: `${13 * s}px`,
     color: 'transparent',
     caretColor: props.scene.theme.sign,
     '--title-placeholder': props.scene.theme.sign,
@@ -136,7 +136,7 @@ const titleStyle = computed(() => {
   opacity: 0.55;
 }
 
-@media (max-width: 899px) {
+@media (max-width: 1179px) {
   .stage-scroll {
     padding: 20px 14px calc(162px + env(safe-area-inset-bottom));
     place-items: center;
